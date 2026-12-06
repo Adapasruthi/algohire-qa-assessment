@@ -15,7 +15,7 @@ Windows 11, Google Chrome 158.0.8127.108, desktop. Tested 5 Dec 2026 11:05 PM to
 | 4 | SQL queries, audit and explanations (Part 5) | `sql/queries.sql` |
 | 5 | Evidence, named to match bug, session and test IDs | `evidence/` |
 | 6 | Automation, Playwright (bonus) | `automation/` (own README) |
-| 7 | Walkthrough video (3 min) | [PASTE LINK] |
+| 7 | Walkthrough video (3 min) | ---- |
 
 ## AI tools note
 I used Claude (Anthropic) to draft the product brief, test cases, SQL queries, Postman collection scripts, Playwright code and report structure.
